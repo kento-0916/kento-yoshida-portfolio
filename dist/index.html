@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="携帯販売で培った提案力を、AIによる企業の課題解決へつなげる吉田健人のポートフォリオ。" />
+    <meta name="theme-color" content="#f8fbfc" />
+    <title>吉田 健人｜Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 22C10 22 10 10 18 10s7 9 10 9' fill='none' stroke='%23078c9a' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='22' r='3' fill='%2368d7d0'/%3E%3Ccircle cx='28' cy='19' r='3' fill='%23078c9a'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ移動</a>
+
+    <header class="hero" id="top">
+      <div class="hero__wash hero__wash--left" aria-hidden="true"></div>
+      <div class="hero__wash hero__wash--right" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero-reveal" style="--delay: 0ms">PORTFOLIO <span></span></p>
+          <h1 class="hero-reveal" style="--delay: 70ms">相手の声を聞き、<br /><em>AI</em>で課題を解決する</h1>
+          <p class="hero__name hero-reveal" style="--delay: 140ms">吉田 健人</p>
+          <p class="hero__lead hero-reveal" style="--delay: 210ms">携帯販売で培った提案力を、次の仕事へ</p>
+
+          <a class="scroll-cue hero-reveal" style="--delay: 280ms" href="#about" aria-label="自己紹介へスクロール">
+            <span class="scroll-cue__line"></span>
+            <span class="scroll-cue__chevron" aria-hidden="true"></span>
+            <span>SCROLL</span>
+          </a>
+        </div>
+
+        <div class="hero-visual hero-reveal" style="--delay: 120ms" aria-hidden="true">
+          <svg viewBox="0 0 700 600" role="presentation">
+            <defs>
+              <linearGradient id="lineGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#177cc4" />
+                <stop offset="1" stop-color="#68d7d0" />
+              </linearGradient>
+              <radialGradient id="nodeGradient">
+                <stop offset="0" stop-color="#fff" />
+                <stop offset=".35" stop-color="#87e6df" stop-opacity=".92" />
+                <stop offset="1" stop-color="#68d7d0" stop-opacity="0" />
+              </radialGradient>
+              <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+                <feGaussianBlur stdDeviation="12" />
+              </filter>
+            </defs>
+            <path class="hero-visual__line" d="M60 470 C170 420 210 456 310 355 S420 312 493 286" />
+            <path class="hero-visual__line hero-visual__line--2" d="M493 286 C555 240 579 146 650 133" />
+            <path class="hero-visual__line hero-visual__line--3" d="M493 286 C575 279 614 244 665 237" />
+            <path class="hero-visual__line hero-visual__line--4" d="M493 286 C568 328 595 371 645 403" />
+
+            <path class="bubble" d="M109 94c0-38 38-69 85-69s85 31 85 69-38 69-85 69c-8 0-16-1-23-3l-27 24 6-34c-25-12-41-32-41-56Z" />
+            <path class="bubble bubble--small" d="M240 143c0-30 31-54 70-54s70 24 70 54-31 54-70 54c-7 0-13-1-19-2l-20 23 3-32c-20-10-34-25-34-43Z" />
+            <circle cx="170" cy="93" r="6" class="bubble-dot" />
+            <circle cx="194" cy="93" r="6" class="bubble-dot" />
+            <circle cx="218" cy="93" r="6" class="bubble-dot" />
+            <path d="M286 135h50m-50 17h40m-40 17h29" class="bubble-mark" />
+
+            <circle cx="493" cy="286" r="54" class="ai-ring" />
+            <circle cx="493" cy="286" r="72" class="ai-orbit" />
+            <circle cx="493" cy="286" r="95" class="ai-orbit ai-orbit--outer" />
+            <circle cx="493" cy="286" r="86" fill="url(#nodeGradient)" filter="url(#softGlow)" opacity=".5" />
+            <text x="493" y="298" text-anchor="middle" class="ai-label">AI</text>
+
+            <circle cx="650" cy="133" r="8" class="end-node" />
+            <circle cx="665" cy="237" r="7" class="end-node" />
+            <circle cx="645" cy="403" r="9" class="end-node" />
+            <text x="558" y="94" class="visual-note">声から、</text>
+            <text x="558" y="114" class="visual-note">次の可能性へ。</text>
+            <text x="575" y="441" class="visual-note">人の想いと、</text>
+            <text x="575" y="461" class="visual-note">技術をつなぐ。</text>
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="story-line" aria-hidden="true"><span class="story-line__progress"></span></div>
+
+      <section class="section section--about" id="about" data-section="01">
+        <span class="section-index" aria-hidden="true">01</span>
+        <div class="section__inner about-grid reveal">
+          <div class="section-copy">
+            <p class="section-kicker">ABOUT ME</p>
+            <h2>自己紹介</h2>
+            <p class="body-copy">携帯販売の仕事をしています。お客様一人ひとりの使い方を丁寧に聞き、その方に合った提案を考えることを大切にしています。</p>
+            <p class="statement">相手の立場に立って、<br />一緒によりよい選択を考える。</p>
+          </div>
+          <figure class="portrait-wrap">
+            <div class="portrait-wrap__halo" aria-hidden="true"></div>
+            <svg class="portrait-wrap__line" viewBox="0 0 520 330" aria-hidden="true">
+              <path d="M1 299 C120 270 105 204 218 218 S385 302 519 202" />
+              <circle cx="218" cy="218" r="6" />
+              <circle cx="519" cy="202" r="6" />
+            </svg>
+            <img src="./assets/kento-yoshida-portrait.png" alt="スーツ姿の吉田健人" width="1088" height="1448" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section--hobbies" id="hobbies" data-section="02">
+        <span class="section-index" aria-hidden="true">02</span>
+        <div class="section__inner hobbies-layout reveal">
+          <div class="section-copy">
+            <p class="section-kicker">INTERESTS</p>
+            <h2>趣味</h2>
+            <p class="body-copy">ゲーム、アニメ、音楽を楽しみながら、新しい表現や体験に触れています。</p>
+          </div>
+          <ul class="hobby-list" aria-label="趣味一覧">
+            <li>
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 24h24c8 0 13 7 14 17l1 6c1 6-6 9-10 5l-8-8H23l-8 8c-4 4-11 1-10-5l1-6c1-10 6-17 14-17Z"/><path d="M19 33v10m-5-5h10m20-3h.1m6 7h.1"/></svg>
+              <span>ゲーム</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="7" y="12" width="50" height="36" rx="2"/><path d="m28 24 13 7-13 8V24Zm-9 30h26"/></svg>
+              <span>アニメ</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M26 45V17l25-5v28M26 25l25-5"/><ellipse cx="18" cy="47" rx="8" ry="6"/><ellipse cx="43" cy="42" rx="8" ry="6"/></svg>
+              <span>音楽</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--strength" id="strength" data-section="03">
+        <span class="section-index" aria-hidden="true">03</span>
+        <div class="section__inner reveal">
+          <div class="section-heading-row">
+            <div class="section-copy">
+              <p class="section-kicker">MY STRENGTH</p>
+              <h2>携帯販売で培った強み</h2>
+            </div>
+            <p class="strength-lead">相手の使い方を聞き、<br />合うものを提案する</p>
+          </div>
+
+          <ol class="process" aria-label="提案までの3つの流れ">
+            <li class="process__step">
+              <div class="process__number">01</div>
+              <div class="process__icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M34 52c-5 3-12 0-12-6V31c0-11 7-19 17-19 9 0 16 7 16 16 0 6-3 11-8 14l-5 3c-2 1-3 3-3 5"/><path d="M30 31c0-6 4-11 9-11 5 0 8 4 8 9 0 4-2 7-6 9"/></svg>
+              </div>
+              <div>
+                <h3>聞く</h3>
+                <p>今の料金、月に使うデータ量、電話・ゲーム・動画などの利用状況を確認する。</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <div class="process__number">02</div>
+              <div class="process__icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M17 9h25l8 8v38H17V9Z"/><path d="M42 9v9h8M25 28h18M25 36h18M25 44h12"/></svg>
+              </div>
+              <div>
+                <h3>整理する</h3>
+                <p>希望と利用状況を照らし合わせ、必要な条件を分かりやすく整理する。</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <div class="process__number">03</div>
+              <div class="process__icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M25 46h14m-12 8h10M18 26c0-9 6-16 14-16s14 7 14 16c0 6-3 10-7 14-2 2-3 4-3 6h-8c0-2-1-4-3-6-4-4-7-8-7-14Z"/><path d="M32 2v4M9 12l5 5M55 12l-5 5M4 31h7M53 31h7"/></svg>
+              </div>
+              <div>
+                <h3>提案する</h3>
+                <p>その人に合う料金プランを、一緒に考えて提案する。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--future" id="future" data-section="04">
+        <span class="section-index" aria-hidden="true">04</span>
+        <div class="section__inner future-grid reveal">
+          <div class="section-copy future-copy">
+            <p class="section-kicker">NEXT CHALLENGE</p>
+            <h2>これから挑戦したいこと</h2>
+            <p class="body-copy">携帯販売で身につけた「聞く・整理する・提案する」という力を、AIを使う仕事にもつなげていきたいと考えています。</p>
+            <p class="future-statement">AIを使いこなし、企業の課題解決に<br class="desktop-only" />貢献できるようになりたい。</p>
+          </div>
+          <div class="future-visual" aria-hidden="true">
+            <svg viewBox="0 0 620 420">
+              <defs>
+                <linearGradient id="roadFade" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#fff" stop-opacity=".35" />
+                  <stop offset="1" stop-color="#fff" stop-opacity=".98" />
+                </linearGradient>
+              </defs>
+              <path class="land land--back" d="M0 210c90-42 134-42 207 0 68 39 118 19 175-11 85-45 142-34 238 14v207H0V210Z" />
+              <path class="land" d="M0 250c92-28 144-8 213 24 74 34 111 8 179-25 88-43 150-15 228 29v142H0V250Z" />
+              <path class="road" d="M281 420c110-78 81-126 154-159 56-25 93-10 126-67" />
+              <path class="road-light" d="M281 420c110-78 81-126 154-159 56-25 93-10 126-67" />
+              <circle cx="561" cy="194" r="7" class="future-node" />
+              <path class="future-ray" d="M561 176v-35m17 39 25-25m-8 45h35" />
+            </svg>
+            <p>今の経験を、<br />次のステージへ。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 将来、作品セクションを追加する場合はこの位置に挿入する -->
+
+      <section class="section section--closing" id="closing" data-section="05">
+        <span class="section-index" aria-hidden="true">05</span>
+        <div class="closing__line" aria-hidden="true"></div>
+        <div class="section__inner closing-content reveal">
+          <p>お読みいただき、ありがとうございます。</p>
+          <p class="closing-name">吉田 健人</p>
+          <a class="back-to-top" href="#top">ページの先頭へ</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
