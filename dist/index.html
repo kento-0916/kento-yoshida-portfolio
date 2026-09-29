@@ -93,11 +93,6 @@
           </div>
           <figure class="portrait-wrap">
             <div class="portrait-wrap__halo" aria-hidden="true"></div>
-            <svg class="portrait-wrap__line" viewBox="0 0 520 330" aria-hidden="true">
-              <path d="M1 299 C120 270 105 204 218 218 S385 302 519 202" />
-              <circle cx="218" cy="218" r="6" />
-              <circle cx="519" cy="202" r="6" />
-            </svg>
             <img src="./assets/kento-yoshida-portrait.png" alt="スーツ姿の吉田健人" width="1088" height="1448" />
           </figure>
         </div>
@@ -113,15 +108,21 @@
           </div>
           <ul class="hobby-list" aria-label="趣味一覧">
             <li>
-              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 24h24c8 0 13 7 14 17l1 6c1 6-6 9-10 5l-8-8H23l-8 8c-4 4-11 1-10-5l1-6c1-10 6-17 14-17Z"/><path d="M19 33v10m-5-5h10m20-3h.1m6 7h.1"/></svg>
+              <span class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M20 24h24c8 0 13 7 14 17l1 6c1 6-6 9-10 5l-8-8H23l-8 8c-4 4-11 1-10-5l1-6c1-10 6-17 14-17Z"/><path d="M19 33v10m-5-5h10m20-3h.1m6 7h.1M25 24l3-7h8l3 7"/><path class="icon-detail" d="M12 24 8 20m44 4 4-4M28 51h8"/></svg>
+              </span>
               <span>ゲーム</span>
             </li>
             <li>
-              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="7" y="12" width="50" height="36" rx="2"/><path d="m28 24 13 7-13 8V24Zm-9 30h26"/></svg>
+              <span class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><rect x="7" y="12" width="50" height="36" rx="3"/><path d="m28 24 13 7-13 8V24Zm-9 30h26M13 18h7m31 0h.1"/><path class="icon-detail" d="m49 7 1 4 4 1-4 1-1 4-1-4-4-1 4-1 1-4Z"/></svg>
+              </span>
               <span>アニメ</span>
             </li>
             <li>
-              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M26 45V17l25-5v28M26 25l25-5"/><ellipse cx="18" cy="47" rx="8" ry="6"/><ellipse cx="43" cy="42" rx="8" ry="6"/></svg>
+              <span class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M26 45V17l25-5v28M26 25l25-5"/><ellipse cx="18" cy="47" rx="8" ry="6"/><ellipse cx="43" cy="42" rx="8" ry="6"/><path class="icon-detail" d="M8 23c4 2 6 5 6 9M4 29c2 1 3 2 4 4M55 18c3 2 5 4 6 7"/></svg>
+              </span>
               <span>音楽</span>
             </li>
           </ul>
@@ -186,17 +187,34 @@
           <div class="future-visual" aria-hidden="true">
             <svg viewBox="0 0 620 420">
               <defs>
-                <linearGradient id="roadFade" x1="0" y1="1" x2="1" y2="0">
-                  <stop offset="0" stop-color="#fff" stop-opacity=".35" />
-                  <stop offset="1" stop-color="#fff" stop-opacity=".98" />
+                <linearGradient id="stageSurface" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".96" />
+                  <stop offset="1" stop-color="#cceced" stop-opacity=".72" />
                 </linearGradient>
+                <radialGradient id="gateGlow">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity="1" />
+                  <stop offset=".25" stop-color="#68d7d0" stop-opacity=".78" />
+                  <stop offset="1" stop-color="#68d7d0" stop-opacity="0" />
+                </radialGradient>
               </defs>
-              <path class="land land--back" d="M0 210c90-42 134-42 207 0 68 39 118 19 175-11 85-45 142-34 238 14v207H0V210Z" />
-              <path class="land" d="M0 250c92-28 144-8 213 24 74 34 111 8 179-25 88-43 150-15 228 29v142H0V250Z" />
-              <path class="road" d="M281 420c110-78 81-126 154-159 56-25 93-10 126-67" />
-              <path class="road-light" d="M281 420c110-78 81-126 154-159 56-25 93-10 126-67" />
-              <circle cx="561" cy="194" r="7" class="future-node" />
-              <path class="future-ray" d="M561 176v-35m17 39 25-25m-8 45h35" />
+              <g class="stage-grid">
+                <path d="M55 352H570M96 290H570M150 228H570M222 166H570" />
+                <path d="M96 102v250M222 102v250M348 102v250M474 102v250" />
+              </g>
+              <g class="stage-platforms">
+                <path d="m76 326 126-35 68 29-126 36Z" />
+                <path d="m222 254 126-35 68 29-126 36Z" />
+                <path d="m368 182 126-35 68 29-126 36Z" />
+              </g>
+              <path class="stage-route" d="M122 321 C188 314 201 273 264 252 S345 235 410 181 S485 137 526 103" />
+              <circle cx="122" cy="321" r="7" class="stage-node" />
+              <circle cx="264" cy="252" r="7" class="stage-node" />
+              <circle cx="410" cy="181" r="7" class="stage-node" />
+              <circle cx="526" cy="103" r="66" fill="url(#gateGlow)" class="stage-glow" />
+              <circle cx="526" cy="103" r="31" class="stage-gate" />
+              <circle cx="526" cy="103" r="47" class="stage-orbit" />
+              <path class="stage-ray" d="M526 39V17m45 41 16-16m3 61h23m-42 45 16 16" />
+              <path class="stage-horizon" d="M466 103h120" />
             </svg>
             <p>今の経験を、<br />次のステージへ。</p>
           </div>

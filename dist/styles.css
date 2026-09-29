@@ -436,25 +436,6 @@ main {
   filter: blur(1px);
 }
 
-.portrait-wrap__line {
-  position: absolute;
-  z-index: 3;
-  right: -40%;
-  bottom: 14%;
-  width: 148%;
-  overflow: visible;
-}
-
-.portrait-wrap__line path {
-  fill: none;
-  stroke: var(--teal-light);
-  stroke-width: 1.2;
-}
-
-.portrait-wrap__line circle {
-  fill: var(--teal-light);
-}
-
 .portrait-wrap img {
   position: absolute;
   z-index: 2;
@@ -492,27 +473,72 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 18px;
+  gap: 20px;
   font-size: 1.04rem;
   font-weight: 600;
 }
 
-.hobby-list li::before {
-  content: "";
-  position: absolute;
+.hobby-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 118px;
+  height: 118px;
+  border: 1px solid rgba(7, 140, 154, 0.12);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 28%, rgba(255, 255, 255, 0.95) 0 8%, transparent 9%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(215, 241, 242, 0.82));
+  box-shadow:
+    inset 0 0 0 9px rgba(255, 255, 255, 0.35),
+    0 16px 36px rgba(7, 140, 154, 0.09);
 }
 
-.hobby-list svg {
-  width: 92px;
-  height: 92px;
-  padding: 20px;
+.hobby-icon::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border: 1px solid rgba(104, 215, 208, 0.42);
   border-radius: 50%;
-  background: rgba(234, 246, 247, 0.78);
+  border-right-color: transparent;
+  transform: rotate(-24deg);
+}
+
+.hobby-icon::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  right: 7px;
+  width: 8px;
+  height: 8px;
+  border: 3px solid #f8fcfc;
+  border-radius: 50%;
+  background: var(--teal-light);
+  box-shadow: 0 0 12px rgba(104, 215, 208, 0.8);
+}
+
+.hobby-list li:nth-child(2) .hobby-icon::before {
+  transform: rotate(58deg);
+}
+
+.hobby-list li:nth-child(3) .hobby-icon::before {
+  transform: rotate(132deg);
+}
+
+.hobby-icon svg {
+  width: 70px;
+  height: 70px;
+  padding: 9px;
   fill: none;
   stroke: var(--teal);
-  stroke-width: 2;
+  stroke-width: 1.85;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.hobby-icon .icon-detail {
+  stroke: var(--teal-light);
+  stroke-width: 1.45;
 }
 
 .section--strength {
@@ -654,15 +680,15 @@ main {
 
 .future-visual svg {
   position: absolute;
-  right: -80px;
-  bottom: 0;
-  width: 125%;
+  right: -45px;
+  bottom: 8px;
+  width: 118%;
 }
 
 .future-visual p {
   position: absolute;
-  top: 14%;
-  right: 2%;
+  top: 9%;
+  right: 4%;
   margin: 0;
   color: var(--ink-soft);
   font-size: 0.82rem;
@@ -670,38 +696,59 @@ main {
   letter-spacing: 0.08em;
 }
 
-.land {
-  fill: rgba(183, 226, 228, 0.46);
-}
-
-.land--back {
-  fill: rgba(255, 255, 255, 0.5);
-}
-
-.road {
+.stage-grid {
   fill: none;
-  stroke: rgba(7, 140, 154, 0.18);
-  stroke-width: 66;
-  stroke-linecap: round;
+  stroke: rgba(7, 140, 154, 0.075);
+  stroke-width: 1;
 }
 
-.road-light {
+.stage-platforms path {
+  fill: url(#stageSurface);
+  stroke: rgba(7, 140, 154, 0.28);
+  stroke-width: 1.2;
+  filter: drop-shadow(0 14px 14px rgba(7, 140, 154, 0.08));
+}
+
+.stage-route {
   fill: none;
-  stroke: url(#roadFade);
-  stroke-width: 50;
-  stroke-linecap: round;
-}
-
-.future-node {
-  fill: var(--teal-light);
-  filter: drop-shadow(0 0 7px rgba(104, 215, 208, 0.8));
-}
-
-.future-ray {
-  fill: none;
-  stroke: var(--teal-light);
+  stroke: var(--teal);
   stroke-width: 2;
   stroke-linecap: round;
+  stroke-dasharray: 4 9;
+}
+
+.stage-node {
+  fill: var(--teal-light);
+  stroke: #fff;
+  stroke-width: 3;
+  filter: drop-shadow(0 0 8px rgba(104, 215, 208, 0.9));
+}
+
+.stage-gate {
+  fill: rgba(255, 255, 255, 0.94);
+  stroke: var(--teal);
+  stroke-width: 2;
+  filter: drop-shadow(0 8px 17px rgba(7, 140, 154, 0.19));
+}
+
+.stage-orbit {
+  fill: none;
+  stroke: rgba(104, 215, 208, 0.55);
+  stroke-width: 1.5;
+  stroke-dasharray: 8 7;
+}
+
+.stage-ray,
+.stage-horizon {
+  fill: none;
+  stroke: var(--teal-light);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.stage-horizon {
+  stroke: rgba(7, 140, 154, 0.16);
+  stroke-dasharray: 2 6;
 }
 
 .section--closing {
@@ -871,19 +918,19 @@ main {
     height: min(130vw, 560px);
   }
 
-  .portrait-wrap__line {
-    right: -24%;
-    width: 128%;
-  }
-
   .hobby-list {
     gap: 14px;
   }
 
-  .hobby-list svg {
-    width: 78px;
-    height: 78px;
-    padding: 17px;
+  .hobby-icon {
+    width: 94px;
+    height: 94px;
+  }
+
+  .hobby-icon svg {
+    width: 60px;
+    height: 60px;
+    padding: 8px;
   }
 
   .section-heading-row {
@@ -930,8 +977,8 @@ main {
   }
 
   .future-visual svg {
-    right: -16%;
-    width: 132%;
+    right: -12%;
+    width: 125%;
   }
 
   .future-visual p {
@@ -975,10 +1022,27 @@ main {
     font-size: 0.9rem;
   }
 
-  .hobby-list svg {
-    width: 67px;
-    height: 67px;
-    padding: 14px;
+  .hobby-icon {
+    width: 78px;
+    height: 78px;
+  }
+
+  .hobby-icon svg {
+    width: 51px;
+    height: 51px;
+    padding: 7px;
+  }
+
+  .hobby-icon::before {
+    inset: -5px;
+  }
+
+  .hobby-icon::after {
+    top: 1px;
+    right: 3px;
+    width: 7px;
+    height: 7px;
+    border-width: 2px;
   }
 
   .process__step {
