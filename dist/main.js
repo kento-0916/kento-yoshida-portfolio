@@ -47,3 +47,26 @@ function requestStoryLineUpdate() {
 window.addEventListener("scroll", requestStoryLineUpdate, { passive: true });
 window.addEventListener("resize", requestStoryLineUpdate);
 updateStoryLine();
+
+const dialogTriggers = document.querySelectorAll("[data-dialog]");
+const dialogs = document.querySelectorAll(".work-dialog");
+
+dialogTriggers.forEach((trigger) => {
+  const dialog = document.getElementById(trigger.dataset.dialog);
+  if (!dialog || typeof dialog.showModal !== "function") return;
+
+  trigger.addEventListener("click", () => {
+    dialog.showModal();
+    document.documentElement.classList.add("dialog-open");
+  });
+});
+
+dialogs.forEach((dialog) => {
+  dialog.addEventListener("close", () => {
+    document.documentElement.classList.remove("dialog-open");
+  });
+
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+});
