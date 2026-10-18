@@ -233,7 +233,7 @@
           </div>
 
           <div class="work-list">
-            <button class="work-card" type="button" data-dialog="schedule-alarm-detail" aria-haspopup="dialog" aria-controls="schedule-alarm-detail">
+            <a class="work-card" href="./works/schedule-alarm/" aria-label="スケジュールアラームの詳細ページを見る">
               <div class="work-card__marker" aria-hidden="true">
                 <span>01</span>
                 <svg viewBox="0 0 96 96"><circle cx="48" cy="51" r="28"/><path d="M48 34v18l12 8M27 18l-8 10m50-10 8 10M22 75l9-8m43 8-9-8"/><path d="M35 79h26"/></svg>
@@ -248,9 +248,9 @@
                 </dl>
               </div>
               <span class="work-card__link">詳細を見る <span aria-hidden="true">→</span></span>
-            </button>
+            </a>
 
-            <button class="work-card work-card--recipe" type="button" data-dialog="pata-recipe-detail" aria-haspopup="dialog" aria-controls="pata-recipe-detail">
+            <a class="work-card work-card--recipe" href="./works/pata-recipe/" aria-label="ぱたレシピの詳細ページを見る">
               <div class="work-card__marker" aria-hidden="true">
                 <span>02</span>
                 <svg viewBox="0 0 96 96"><path d="M27 24h42v48H27z"/><path d="M37 17v14m22-14v14M37 44h22M37 55h13M37 66h18"/><circle cx="68" cy="68" r="12"/><path d="m64 68 3 3 6-7"/></svg>
@@ -266,36 +266,8 @@
                 </dl>
               </div>
               <span class="work-card__link">詳細を見る <span aria-hidden="true">→</span></span>
-            </button>
+            </a>
           </div>
-
-          <dialog class="work-dialog" id="schedule-alarm-detail" aria-labelledby="schedule-alarm-title">
-            <div class="work-dialog__surface">
-              <form method="dialog"><button class="work-dialog__close" type="submit" aria-label="詳細を閉じる">×</button></form>
-              <p class="section-kicker">01 / SCHEDULE &amp; ALARM</p>
-              <h3 id="schedule-alarm-title">スケジュールアラーム</h3>
-              <p class="work-dialog__lead">予定を入れるタイミングでアラームも設定できる、忘れやすい毎日を支えるアラームサイトです。</p>
-              <div class="work-dialog__grid">
-                <section><h4>こんな人へ</h4><p>予定やアラームの設定をつい忘れてしまう人、起きるのが苦手な人に向けて設計しました。</p></section>
-                <section><h4>工夫した機能</h4><ul><li>10分おきに鳴らす回数を指定できる繰り返し設定</li><li>ランダムな4桁を指定順にタップする起床チェック</li><li>頭を使う操作を通して、目覚めたかを確認する仕組み</li></ul></section>
-              </div>
-              <a class="work-dialog__visit" href="https://schedule-alarm-web.vercel.app/" target="_blank" rel="noopener noreferrer">スケジュールアラームを開く <span aria-hidden="true">↗</span></a>
-            </div>
-          </dialog>
-
-          <dialog class="work-dialog" id="pata-recipe-detail" aria-labelledby="pata-recipe-title">
-            <div class="work-dialog__surface">
-              <form method="dialog"><button class="work-dialog__close" type="submit" aria-label="詳細を閉じる">×</button></form>
-              <p class="section-kicker">02 / RECIPE SUGGESTION</p>
-              <h3 id="pata-recipe-title">ぱたレシピ</h3>
-              <p class="work-dialog__lead">冷蔵庫にある食材から献立を提案し、忙しい日でも自炊を続けやすくするレシピサイトです。</p>
-              <div class="work-dialog__grid">
-                <section><h4>こんな人へ</h4><p>手元の食材で何を作るか迷う人、献立を考える時間を短くしたい人に向けて制作しました。</p></section>
-                <section><h4>工夫した機能</h4><ul><li>食材・調理時間・人数・ジャンルから条件に合う献立を提案</li><li>主菜・副菜・汁物を一度に提案し、栄養バランスにも配慮</li><li>通常と作り置きを切り替えられ、調理の段取りも確認可能</li></ul></section>
-              </div>
-              <a class="work-dialog__visit" href="https://pata-recipe.vercel.app/" target="_blank" rel="noopener noreferrer">ぱたレシピを開く <span aria-hidden="true">↗</span></a>
-            </div>
-          </dialog>
         </div>
       </section>
 
