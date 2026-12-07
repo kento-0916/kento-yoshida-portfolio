@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AI経費申請・管理アプリの制作詳細。AIによる領収書の読取補助と、承認・精算を一元管理するアプリです。" />
+    <title>AI経費申請・管理アプリ｜吉田 健人 Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body class="work-page">
+    <header class="work-page__header"><a class="brand" href="../../">KENTO YOSHIDA</a><a class="work-page__back" href="../../#works">制作したサイトへ戻る</a></header>
+    <main>
+      <section class="work-page__hero">
+        <p class="section-kicker">05 / EXPENSE MANAGEMENT</p>
+        <h1>AI経費申請・<br />管理アプリ</h1>
+        <p>領収書の入力補助から申請、承認、精算までを一元化し、社員と管理者の経費処理を支える業務アプリです。</p>
+        <a class="work-page__visit" href="https://ai-expense-application.vercel.app/" target="_blank" rel="noopener noreferrer">サイトを開く <span aria-hidden="true">↗</span></a>
+      </section>
+      <section class="work-page__overview" aria-label="概要"><div><span>01</span><strong>領収書を登録</strong><p>複数枚の申請にも対応</p></div><div><span>02</span><strong>AIが入力を補助</strong><p>日付・金額・分類・用途を提案</p></div><div><span>03</span><strong>承認・精算を管理</strong><p>領収書単位で状態を記録</p></div></section>
+      <section class="work-page__details" aria-label="詳細"><article><p class="work-page__label">PURPOSE</p><h2>分散した経費処理を、一つの流れにする</h2><p>LINEやメールに分散しがちな経費申請をまとめ、社員の申請から経理・社長の承認、精算までを追えるようにすることを目指しました。</p></article><article><p class="work-page__label">FEATURES</p><h2>申請から精算まで、領収書単位で管理</h2><ol class="work-page__feature-list"><li><strong>AI領収書読取</strong><span>日付、金額、経費分類、用途を提案し、利用者が確認・修正してから提出します。</span></li><li><strong>段階的な承認</strong><span>経理担当の一次承認、社長の最終承認、経理担当による精算を分けて管理します。</span></li><li><strong>検索・集計・通知</strong><span>申請の状況を検索・絞り込み、月別・社員別・分類別に確認できます。</span></li></ol></article></section>
+      <section class="work-page__journey" aria-labelledby="flow-title"><div class="work-page__journey-heading"><p class="work-page__label">USER FLOW</p><h2 id="flow-title">領収書ごとに、確実に進める</h2></div><ol><li><span>01</span><div><h3>社員が申請を作成</h3><p>領収書を添付し、AIの読み取り結果を確認・補正して申請を提出します。</p></div></li><li><span>02</span><div><h3>管理者が内容を確認</h3><p>経理担当と社長が領収書単位で承認、差戻し、却下を判断します。</p></div></li><li><span>03</span><div><h3>経理が精算を記録</h3><p>最終承認済みの領収書を精算し、日時・担当者・履歴を残します。</p></div></li></ol></section>
+      <section class="work-page__feature-detail" aria-labelledby="detail-title"><div class="work-page__journey-heading"><p class="work-page__label">DESIGN PRINCIPLE</p><h2 id="detail-title">AIを入力補助として使う</h2></div><div class="work-page__feature-cards"><article><span class="work-page__icon" aria-hidden="true">AI</span><h3>結果は必ず確認</h3><p>AIが読み取った値をそのまま確定せず、利用者が確認してから申請する流れです。</p></article><article><span class="work-page__icon" aria-hidden="true">□</span><h3>一部だけでも進められる</h3><p>複数の領収書を含む申請でも、問題のない領収書は承認・精算を続けられます。</p></article><article><span class="work-page__icon" aria-hidden="true">◎</span><h3>履歴を残す</h3><p>承認、差戻し、却下、精算といった操作を、理由とともに記録します。</p></article></div></section>
+    </main>
+    <footer class="work-page__footer"><a href="../../#works">制作したサイト一覧へ戻る</a></footer>
+  </body>
+</html>

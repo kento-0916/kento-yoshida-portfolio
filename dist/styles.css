@@ -1007,6 +1007,16 @@ main {
   font-size: clamp(1rem, 2vw, 1.2rem);
 }
 
+.work-page__notice {
+  max-width: 610px;
+  margin: 30px 0 0;
+  padding: 16px 18px;
+  border-left: 2px solid var(--teal-light);
+  background: rgba(255, 255, 255, 0.62);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
 .work-page__visit {
   display: inline-flex;
   gap: 12px;

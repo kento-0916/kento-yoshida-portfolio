@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="設備点検報告システムの制作詳細。写真とメモから、点検報告の整理・確認・共有を支援するアプリです。" />
+    <title>設備点検報告システム｜吉田 健人 Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body class="work-page">
+    <header class="work-page__header"><a class="brand" href="../../">KENTO YOSHIDA</a><a class="work-page__back" href="../../#works">制作したサイトへ戻る</a></header>
+    <main>
+      <section class="work-page__hero">
+        <p class="section-kicker">03 / FACILITY REPORTING</p>
+        <h1>設備点検報告<br />システム</h1>
+        <p>現場から届く写真や短いメモを、管理担当が確認しやすい点検報告へ整理する業務支援アプリです。</p>
+        <a class="work-page__visit" href="https://equipment-inspection-steel.vercel.app/" target="_blank" rel="noopener noreferrer">サイトを開く <span aria-hidden="true">↗</span></a>
+      </section>
+      <section class="work-page__overview" aria-label="概要"><div><span>01</span><strong>写真・メモを登録</strong><p>情報が不足していても下書き保存</p></div><div><span>02</span><strong>AIが整理を提案</strong><p>観察・未確認・質問を分けて表示</p></div><div><span>03</span><strong>確認して共有へ</strong><p>履歴を残しながら進捗管理</p></div></section>
+      <section class="work-page__details" aria-label="詳細"><article><p class="work-page__label">PURPOSE</p><h2>点検報告を、正確に引き継ぐ</h2><p>写真だけ、または情報が不足したメモだけで届く現場報告を、管理担当が確認・修正し、必要な関係者へ共有できる形に整理することを目的にしました。</p></article><article><p class="work-page__label">FEATURES</p><h2>AIに任せきりにしない報告管理</h2><ol class="work-page__feature-list"><li><strong>AI解析と確認</strong><span>写真やメモから観察内容、建物候補、未確認事項、追加質問を提案します。</span></li><li><strong>検索・絞り込み</strong><span>状態、建物、日付、キーワードから必要な報告を探せます。</span></li><li><strong>PDFと履歴</strong><span>確認・共有・状態変更の履歴を記録し、報告書をPDFとして出力できます。</span></li></ol></article></section>
+      <section class="work-page__journey" aria-labelledby="flow-title"><div class="work-page__journey-heading"><p class="work-page__label">USER FLOW</p><h2 id="flow-title">現場から対応完了までをつなぐ</h2></div><ol><li><span>01</span><div><h3>報告を登録</h3><p>写真またはメモを登録し、情報がそろっていない場合も下書きとして保存します。</p></div></li><li><span>02</span><div><h3>AIの提案を確認</h3><p>観察できること、現場からの申告、未確認事項を分けて確認・修正します。</p></div></li><li><span>03</span><div><h3>共有と対応を記録</h3><p>内容を確認してPDF出力・手動共有を行い、対応状況を履歴として残します。</p></div></li></ol></section>
+      <section class="work-page__feature-detail" aria-labelledby="detail-title"><div class="work-page__journey-heading"><p class="work-page__label">DESIGN PRINCIPLE</p><h2 id="detail-title">推測を確定情報にしない設計</h2></div><div class="work-page__feature-cards"><article><span class="work-page__icon" aria-hidden="true">AI</span><h3>人による最終確認</h3><p>AIの結果はあくまで提案として扱い、管理担当が確認・修正してから共有する設計です。</p></article><article><span class="work-page__icon" aria-hidden="true">?</span><h3>未確認を残す</h3><p>分からない項目を推測で埋めず、必要な追加写真や説明を確認できるようにしました。</p></article><article><span class="work-page__icon" aria-hidden="true">◎</span><h3>状態を見える化</h3><p>確認中・共有準備・共有済み・対応完了の流れを一覧で把握できます。</p></article></div></section>
+    </main>
+    <footer class="work-page__footer"><a href="../../#works">制作したサイト一覧へ戻る</a></footer>
+  </body>
+</html>
